@@ -67,13 +67,14 @@ Rather than altering the source CSV, I built a two-layer database in MySQL (`cms
 The interactive Power BI report (`Hospital_general_report.pbix`) is organized into three pages with global slicers for **State** and **Hospital Type**:
 
 1. **Landscape & Access:** Facility counts, emergency service coverage, and breakdowns by hospital type and ownership.
-   ![Landscape and Access](screenshots/Landscape%20%26%20Access.png)
+   ![Landscape and Access](Landscape%20%26%20Access.png)
 
 2. **Star Rating & Eligibility:** Average star rating, high- vs. low-rated shares (calculated strictly over rated facilities), 1–5 star distribution, and unrated facility counts by CMS footnote code.
-   ![Star Rating and Eligibility](screenshots/Star%20Rating%20%26%20Eligibility.png)
+   ![Star Rating and Eligibility](Star%20Rating%20%26%20Eligibility.png)
 
 3. **Quality Domain Breakdown:** Benchmark performance (`Better %` vs. `Worse %`) across Mortality, Safety of Care, and Readmissions, paired with an ownership summary table showing sample sizes alongside ratings.
-   ![Quality Domain Breakdown](screenshots/Quality%20Domain%20Breakdown.png)
+   ![Quality Domain Breakdown](Quality%20Domain%20Breakdown.png)
+
 
 ---
 
